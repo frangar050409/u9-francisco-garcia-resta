@@ -1,0 +1,187 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background-color: #eef2f7;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #0a1f44;
+	padding: 24px;
+}
+
+.tarjeta {
+	background-color: #ffffff;
+	border: 1px solid #d7dee8;
+	border-radius: 12px;
+	max-width: 480px;
+	width: 100%;
+	padding: 40px;
+	text-align: center;
+	box-shadow: 0 10px 25px rgba(10, 31, 68, 0.08);
+}
+
+h1 {
+	font-size: 28px;
+	margin-bottom: 4px;
+}
+
+.opciones {
+	display: flex;
+	justify-content: center;
+	gap: 12px;
+	margin-bottom: 24px;
+	flex-wrap: wrap;
+}
+
+.opcion {
+	background-color: #f2f5fa;
+	border: 1px solid #d7dee8;
+	border-radius: 8px;
+	padding: 10px 16px;
+	font-size: 15px;
+	font-family: inherit;
+	color: #0a1f44;
+	cursor: pointer;
+}
+
+.opcion:hover {
+	background-color: #e3e8f0;
+}
+
+.instrucciones {
+	color: #33415c;
+	line-height: 1.6;
+	margin-bottom: 20px;
+}
+
+.formulario {
+	display: flex;
+	gap: 8px;
+	margin-bottom: 20px;
+}
+
+.formulario input {
+	flex: 1;
+	padding: 10px 14px;
+	border: 1px solid #d7dee8;
+	border-radius: 8px;
+	font-size: 15px;
+	font-family: inherit;
+}
+
+.formulario button {
+	background-color: #0a1f44;
+	color: #ffffff;
+	border: none;
+	border-radius: 8px;
+	padding: 10px 20px;
+	font-size: 15px;
+	font-family: inherit;
+	cursor: pointer;
+}
+
+.formulario button:hover {
+	background-color: #142c5c;
+}
+
+.continuar {
+	display: none;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+	margin-bottom: 20px;
+}
+
+.continuar p {
+	margin: 0;
+	font-size: 14px;
+	color: #33415c;
+}
+
+.continuar button {
+	background-color: #0a1f44;
+	color: #ffffff;
+	border: none;
+	border-radius: 8px;
+	padding: 6px 16px;
+	font-size: 14px;
+	font-family: inherit;
+	cursor: pointer;
+}
+
+.continuar button.no {
+	background-color: #f2f5fa;
+	color: #33415c;
+	border: 1px solid #d7dee8;
+}
+
+.continuar button:hover {
+	opacity: 0.85;
+}
+
+.historial {
+	text-align: left;
+	max-height: 220px;
+	overflow-y: auto;
+	margin-bottom: 20px;
+}
+
+.historial p {
+	padding: 8px 12px;
+	border-radius: 6px;
+	margin-bottom: 6px;
+	font-size: 14px;
+	background-color: #f2f5fa;
+}
+
+.historial p.gano { color: #1e7a44; }
+.historial p.perdio { color: #a3323a; }
+.historial p.empate { color: #8a6d1a; }
+
+.resultado {
+	border-radius: 8px;
+	padding: 16px;
+	margin-bottom: 24px;
+	font-weight: bold;
+	background-color: #f2f5fa;
+	border: 1px solid #d7dee8;
+	color: #33415c;
+}
+
+.resultado.gano {
+	background-color: #e6f6ec;
+	border-color: #a6e2bc;
+	color: #1e7a44;
+}
+
+.resultado.perdio {
+	background-color: #fbe9ea;
+	border-color: #f0b7bb;
+	color: #a3323a;
+}
+
+.resultado.empate {
+	background-color: #fff6e0;
+	border-color: #f0dc9e;
+	color: #8a6d1a;
+}
+
+.resultado.invalido {
+	background-color: #f2f5fa;
+	border-color: #d7dee8;
+	color: #5b6b85;
+	font-style: italic;
+	font-weight: normal;
+}
+
+.resultado.fin {
+	background-color: #0a1f44;
+	border-color: #0a1f44;
+	color: #ffffff;
+}

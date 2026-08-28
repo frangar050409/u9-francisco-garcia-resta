@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Piedra, Papel o Tijera | Clásico</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+	<main class="tarjeta">
+		<h1>Piedra, Papel o Tijera</h1>
+
+		<p class="instrucciones">
+			Escribí Piedra, Papel o Tijera (mayúscula o minúscula, es lo mismo)
+			y arrancá la ronda. Te contamos si ganaste, perdiste o empataste,
+			y después te preguntamos si querés jugar otra vez.
+		</p>
+
+		<div class="opciones">
+			<button type="button" class="opcion" onclick="elegir('Piedra')">🪨 Piedra</button>
+			<button type="button" class="opcion" onclick="elegir('Papel')">📄 Papel</button>
+			<button type="button" class="opcion" onclick="elegir('Tijera')">✂️ Tijera</button>
+		</div>
+
+		<div class="formulario">
+			<input type="text" id="jugada" placeholder="Piedra, Papel o Tijera">
+			<button type="button" id="jugarBtn" onclick="jugar()">Jugar</button>
+		</div>
+
+		<div id="resultado" class="resultado">Esperando tu jugada...</div>
+
+		<div id="continuar" class="continuar">
+			<p>¿Querés jugar de nuevo?</p>
+			<button type="button" onclick="jugarDeNuevo()">Sí</button>
+			<button type="button" class="no" onclick="terminar()">No</button>
+		</div>
+
+		<div id="historial" class="historial"></div>
+	</main>
+
+	<script src="script.js"></script>
+</body>
+</html>
